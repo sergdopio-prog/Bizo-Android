@@ -1,5 +1,5 @@
 
-name: Build BIZO Android APK
+name: BIZO Android APK
 
 on:
   workflow_dispatch:
