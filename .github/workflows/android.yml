@@ -1,4 +1,4 @@
-YAML
+
 name: Build BIZO Android APK
 
 on:
@@ -29,3 +29,4 @@ jobs:
         with:
           name: BIZO-Android-debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+
