@@ -1,8 +1,6 @@
-
-
 name: BIZO Android APK
 
-"on":
+on:
   workflow_dispatch:
 
 jobs:
@@ -18,9 +16,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
 
       - name: Build APK
         run: gradle assembleDebug
